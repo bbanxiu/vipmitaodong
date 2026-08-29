@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bbanxiu.github.io/vipmitaodong/sitemap.xml
